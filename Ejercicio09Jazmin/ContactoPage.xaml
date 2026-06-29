@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio09Jazmin.ContactoPage"
+             Title="ContactoPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20" HorizontalOptions="Center" VerticalOptions="Center">
+
+            <Label Text="Datos de Contacto" 
+                   FontSize="24" 
+                   FontAttributes="Bold" 
+                   TextColor="#2C3E50" 
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,10"/>
+
+            <Frame BackgroundColor="White" BorderColor="#E5E7EB" CornerRadius="10" Padding="15" WidthRequest="300">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Correo Electrónico:" FontSize="12" TextColor="Gray" FontAttributes="Bold"/>
+                    <Label Text="jazminpena@email.com" FontSize="16" TextColor="#34495E"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" BorderColor="#E5E7EB" CornerRadius="10" Padding="15" WidthRequest="300">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Dirección:" FontSize="12" TextColor="Gray" FontAttributes="Bold"/>
+                    <Label Text="Lourdes Colón, El Salvador" FontSize="16" TextColor="#34495E" LineBreakMode="WordWrap"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

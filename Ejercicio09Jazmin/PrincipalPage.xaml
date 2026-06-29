@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio09Jazmin.PrincipalPage"
+             Title="PrincipalPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20" HorizontalOptions="Center" VerticalOptions="Center">
+
+            <Image Source="dotnet_bot.png" 
+                   HeightRequest="120" 
+                   WidthRequest="120" 
+                   HorizontalOptions="Center" 
+                   Margin="0,0,0,10"/>
+
+            <Label Text="Información Personal" 
+                   FontSize="24" 
+                   FontAttributes="Bold" 
+                   TextColor="#2C3E50" 
+                   HorizontalOptions="Center"/>
+
+            <Frame BackgroundColor="White" BorderColor="#E5E7EB" CornerRadius="10" Padding="15" WidthRequest="300">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Nombre:" FontSize="12" TextColor="Gray" FontAttributes="Bold"/>
+                    <Label Text="Jazmin Peña" FontSize="18" TextColor="#34495E"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="White" BorderColor="#E5E7EB" CornerRadius="10" Padding="15" WidthRequest="300">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Teléfono:" FontSize="12" TextColor="Gray" FontAttributes="Bold"/>
+                    <Label Text="+503 6140-6579" FontSize="18" TextColor="#34495E"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

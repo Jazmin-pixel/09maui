@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio09jazmin\\ejercicio09jazmin\\mitabbedpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|solutionrelative:ejercicio09jazmin\\mitabbedpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio09jazmin\\ejercicio09jazmin\\mitabbedpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|solutionrelative:ejercicio09jazmin\\mitabbedpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio09jazmin\\ejercicio09jazmin\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|solutionrelative:ejercicio09jazmin\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio09jazmin\\ejercicio09jazmin\\principalpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|solutionrelative:ejercicio09jazmin\\principalpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_07\\ejercicio09jazmin\\ejercicio09jazmin\\contactopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6E62605-5B96-478F-AC35-204B36CCE25B}|Ejercicio09Jazmin\\Ejercicio09Jazmin.csproj|solutionrelative:ejercicio09jazmin\\contactopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MiTabbedPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\MiTabbedPage.xaml.cs",
+              "RelativeDocumentMoniker": "Ejercicio09Jazmin\\MiTabbedPage.xaml.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\MiTabbedPage.xaml.cs",
+              "RelativeToolTip": "Ejercicio09Jazmin\\MiTabbedPage.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T15:09:37.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Ejercicio09Jazmin\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\App.xaml.cs",
+              "RelativeToolTip": "Ejercicio09Jazmin\\App.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T15:04:50.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MiTabbedPage.xaml",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\MiTabbedPage.xaml",
+              "RelativeDocumentMoniker": "Ejercicio09Jazmin\\MiTabbedPage.xaml",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\MiTabbedPage.xaml",
+              "RelativeToolTip": "Ejercicio09Jazmin\\MiTabbedPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T15:03:37.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContactoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\ContactoPage.xaml",
+              "RelativeDocumentMoniker": "Ejercicio09Jazmin\\ContactoPage.xaml",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\ContactoPage.xaml",
+              "RelativeToolTip": "Ejercicio09Jazmin\\ContactoPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T14:59:28.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PrincipalPage.xaml",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\PrincipalPage.xaml",
+              "RelativeDocumentMoniker": "Ejercicio09Jazmin\\PrincipalPage.xaml",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_07\\Ejercicio09Jazmin\\Ejercicio09Jazmin\\PrincipalPage.xaml",
+              "RelativeToolTip": "Ejercicio09Jazmin\\PrincipalPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T14:19:01.894Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
